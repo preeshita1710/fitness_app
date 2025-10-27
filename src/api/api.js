@@ -2,7 +2,7 @@ import axios from "axios";
 
 // Create a base axios instance for your backend API
 const API = axios.create({
-  baseURL: "http://localhost:5000/api", // backend runs on port 5000
+  baseURL: "https://fitness-app-backend-yva2.onrender.com", // backend runs on port 5000
 });
 
 // Export functions to call your backend endpoints
